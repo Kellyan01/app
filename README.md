@@ -13,5 +13,9 @@ une application de connexion Super !
 ```bash
 . connect.sh
 ```
+
+## Prérequis
+Un simple Raspberry Pie fait très l'affaire.
+
 ## Auteur
 Yoann Depriester

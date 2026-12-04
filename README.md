@@ -13,4 +13,5 @@ une application de connexion Super !
 ```bash
 . connect.sh
 ```
-
+## Auteur
+Yoann Depriester

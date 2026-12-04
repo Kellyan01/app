@@ -1,3 +1,4 @@
+# Interface de connexion utilisateur
 read -p "Votre login : " LOGIN
 read -p "Votre mot de passe : " PASSWORD
 . env.sh
